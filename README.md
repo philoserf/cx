@@ -156,6 +156,8 @@ Run `task bench` to regenerate.
 
 ## Development
 
+The [architectural decisions](docs/adr/) explain how `cx` got here and which choices changed.
+
 ```bash
 task setup    # Install the Homebrew toolchain from the Brewfile
 task check    # lint, then test — the gate
