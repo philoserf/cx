@@ -16,6 +16,8 @@ expensive to rediscover. It deliberately does not restate the design.
   **Read it before changing the write path or the catalogues.**
 - **`WALKTHROUGH.md`** — how a command runs, in order, with snippets.
 - **`README.md`** — the user-facing interface and the performance table.
+- Read [docs/adr/](docs/adr/) before proposing architectural changes. Follow the
+  existing numbering and style for new records and link replacements both ways.
 
 If something here and `THEORY.md` disagree, `THEORY.md` is the considered account
 and this file is the summary that drifted.
